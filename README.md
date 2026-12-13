@@ -4,17 +4,19 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg"><img alt="César Díaz — Backend Engineer · Full Stack" src="assets/profile-dark.svg" width="100%"></picture>
 </a>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/xmas-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/xmas-light.svg"><img alt="Animated Christmas tree — happy holidays" src="assets/xmas-dark.svg" width="100%"></picture>
+
 <a href="https://portfolio-xplq.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-0a0f1c?style=for-the-badge&logo=vercel&logoColor=34d399"></a>
-<a href="https://portfolio-xplq.vercel.app/cv.pdf"><img alt="CV" src="https://img.shields.io/badge/CV_%2F_RÉSUMÉ-0a0f1c?style=for-the-badge&logo=readdotcv&logoColor=818cf8"></a>
-<a href="https://www.linkedin.com/in/cesarenriquediazmaldonado/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0a0f1c?style=for-the-badge&logo=linkedin&logoColor=38bdf8"></a>
-<a href="mailto:dcesar664@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-0a0f1c?style=for-the-badge&logo=gmail&logoColor=f87171"></a>
+<a href="https://portfolio-xplq.vercel.app/cv.pdf"><img alt="CV" src="https://img.shields.io/badge/CV_%2F_RÉSUMÉ-0a0f1c?style=for-the-badge&logo=readdotcv&logoColor=f87171"></a>
+<a href="https://www.linkedin.com/in/cesarenriquediazmaldonado/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0a0f1c?style=for-the-badge&logo=linkedin&logoColor=fbbf24"></a>
+<a href="mailto:dcesar664@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-0a0f1c?style=for-the-badge&logo=gmail&logoColor=34d399"></a>
 
 <br>
 
 <img alt="Available for internships and junior roles" src="https://img.shields.io/badge/●_AVAILABLE-INTERNSHIPS_%26_JUNIOR_ROLES-052e2b?style=flat-square&labelColor=052e2b&color=064e3b">
 
 <p>
-  <strong>Backend-first developer building APIs, data models and secure workflows.</strong><br>
+  <strong>I build what runs behind the screen: APIs, data models and secure workflows — from a self-hosted homelab to a hackathon-winning app.</strong><br>
   <sub>Computer Systems Engineering @ Tecnológico de Morelia · Morelia, Mexico</sub>
 </p>
 
@@ -27,7 +29,6 @@
 </a>
 
 <h3>Selected work</h3>
-<p><sub>Products, research and infrastructure — each card shows my direct contribution, system flow and measurable signal.</sub></p>
 
 <a href="https://github.com/Cesaredmyt/Hackapony"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rutasegura-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-rutasegura-light.svg"><img alt="RutaSegura ITM" src="assets/project-rutasegura-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/Cesaredmyt/Kuni"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kuni-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-kuni-light.svg"><img alt="Kuni" src="assets/project-kuni-dark.svg" width="49%"></picture></a>

@@ -29,6 +29,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Opcional: un PAT con read:user para contar también contribuciones privadas.
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+      - name: Decoración navideña (solo en temporada)
+        run: python scripts/xmas_decor.py
       - name: Guardar cambios
         run: |
           git config user.name "github-actions[bot]"
