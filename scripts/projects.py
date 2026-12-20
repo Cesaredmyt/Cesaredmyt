@@ -43,6 +43,13 @@ PROJECTS = [
          highlights=["Built a bilingual React 19 experience", "Created light/dark themes with accessible motion", "Optimized lazy sections and responsive media"],
          metrics=[("Locales", "2"), ("Themes", "2"), ("Sections", "6")],
          flow=["CONTENT", "REACT", "MOTION", "DEPLOY"]),
+    dict(slug="cfdi", repo="gestor-cfdi", icon="C", title="CFDI Invoice Manager", note="Backend & security · 2026",
+         desc="Web app for accounting firms that parses, validates and classifies Mexican e-invoices (CFDI 4.0).",
+         tags=["Next.js", "PostgreSQL", "Supabase"],
+         highlights=["Built auto-approval for low-risk invoices", "Hardened uploads: ZIP, currency, amounts", "Integrated the final pre-delivery review"],
+         metrics=[("Migrations", "74"), ("Tests", "500+"), ("Status", "SAT")],
+         flow=["UPLOAD", "PARSE", "SAT", "APPROVE"],
+         signal="live demo · gestor-cfdi.vercel.app"),
     dict(slug="projexus", repo="ProjeXus", icon="P", title="ProjeXus", note="Backend developer · 2025",
          desc="Regional competition platform with a Spring Boot REST backend and PostgreSQL relational model.",
          tags=["Spring Boot", "PostgreSQL", "Next.js"],
@@ -128,7 +135,9 @@ def project_svg(theme: str, project: dict, meta: dict) -> str:
 
     owner = project.get("owner", USER)
     label = f"{owner.lower()}/{project['repo'].lower()}" if project["repo"] else "self-hosted/home-lab"
-    if meta:
+    if project.get("signal"):
+        repo_signal = project["signal"]
+    elif meta:
         repo_signal = f"{fmt(meta['commits'])} commits · #{meta['rank']} contributor · {ago(meta.get('pushed'))}"
     elif project["repo"]:
         repo_signal = "repository metrics temporarily unavailable"

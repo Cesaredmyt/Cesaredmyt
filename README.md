@@ -37,7 +37,7 @@
 <a href="https://github.com/Cesaredmyt/fraud-detection-itm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-fraud-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-fraud-light.svg"><img alt="Fraud Detection" src="assets/project-fraud-dark.svg" width="49%"></picture></a>
 <br>
 <a href="https://portfolio-xplq.vercel.app/#homelab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-homelab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-homelab-light.svg"><img alt="Home Lab" src="assets/project-homelab-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/Cesaredmyt/ProjeXus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-projexus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-projexus-light.svg"><img alt="ProjeXus" src="assets/project-projexus-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/Cesaredmyt/gestor-cfdi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cfdi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-cfdi-light.svg"><img alt="CFDI Invoice Manager" src="assets/project-cfdi-dark.svg" width="49%"></picture></a>
 
 <h3>GitHub activity</h3>
 
