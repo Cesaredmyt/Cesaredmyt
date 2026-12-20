@@ -25,8 +25,8 @@
   },
   "portfolio": {
     "stars": 0,
-    "pushed": "2026-11-25T06:23:54Z",
-    "commits": 8,
+    "pushed": "2026-12-20T06:18:01Z",
+    "commits": 11,
     "share": 1.0,
     "rank": 1,
     "people": 1
@@ -54,5 +54,13 @@
     "share": 0.20320855614973263,
     "rank": 3,
     "people": 4
+  },
+  "cfdi": {
+    "stars": 0,
+    "pushed": "2026-12-20T06:18:05Z",
+    "commits": 7,
+    "share": 0.05303030303030303,
+    "rank": 5,
+    "people": 6
   }
 }
